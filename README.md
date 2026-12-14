@@ -1,6 +1,6 @@
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 14.12.2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -36,8 +36,8 @@
 ### Output:
 ![empd ex4](https://github.com/user-attachments/assets/efef415f-7304-43cd-9fef-2c080b3058fc)
 
-### Name:D.Raju
-### Register Number:24003778
+### Name:AAKASH.S
+### Register Number:26013846
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
